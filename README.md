@@ -57,6 +57,22 @@ The architecture combines REST APIs, concurrent data processing, geospatial quer
 
 ---
 
+## Experimental Projects
+
+### Rails Angular Jobs
+
+A proof of concept exploring Ruby on Rails as a Backend for Frontend (BFF) for the Candidate platform.
+
+The project implements REST API integration, session-based authentication, in-memory session reuse, data normalization, error handling, pagination, and mock support, with an Angular frontend.
+
+Designed as a lightweight monorepo to explore cross-stack integration and alternative backend architectures.
+
+[Repository](https://github.com/hltav/rails-angular-jobs)
+
+`Ruby` `Ruby on Rails` `Angular` `TypeScript` `BFF` `REST APIs` `Docker` `RSpec`
+
+---
+
 ## Technologies
 
 ### Backend
