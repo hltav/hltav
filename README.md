@@ -21,11 +21,11 @@
 
 ## About me
 
-Backend-focused software engineer working with **Node.js, TypeScript, Go and PHP**.
+Backend Software Engineer specializing in Go, Node.js, TypeScript, and PHP/Laravel.
 
-I currently contribute as **Technical Lead and Backend Maintainer at [Candidate](https://github.com/Cla-Code-Community/candidate)** and develop **[RT Sports Manager](https://rtsportsmanager.com)**, a sports bankroll management product.
+I contribute to the technical leadership and backend architecture of Candidate, an open-source job aggregation platform, and develop Movivia (Open Transit), an urban mobility platform focused on real-time transit data and geospatial processing.
 
-My main interests are backend architecture, service communication, performance, testing, Docker infrastructure and production reliability.
+My main interests include software architecture, system modernization, distributed systems, concurrent processing, performance optimization, scalability, and production reliability.
 
 ---
 
@@ -43,15 +43,17 @@ A recent Go-based scraper evolution reduced the execution time of 5–6 keyword 
 
 ---
 
-### RT Sports Manager
+### Movivia (Open Transit)
 
-Sports bankroll management product currently under active development.
+Open-source urban mobility platform focused on public transportation, real-time vehicle tracking, geospatial processing, and GTFS data integration.
 
-The platform includes authentication, bankroll and betting management, transactional emails and sports statistics. Its architecture is evolving to use **Go and gRPC for intensive processing**, while Node.js remains responsible for the main application and business workflows.
+Led the backend modernization from Laravel PHP to Laravel Go and the database migration from MySQL to PostgreSQL/PostGIS, focusing on throughput, latency, concurrency, scalability, and computational efficiency.
 
-[Backend](https://github.com/hltav/pgbsports_project) • [Frontend](https://github.com/hltav/rtsm_dashboard) • [Application](https://rtsportsmanager.vercel.app)
+The architecture combines REST APIs, concurrent data processing, geospatial queries, caching strategies, and an Angular Progressive Web Application (PWA).
 
-`NestJS` `Fastify` `Next.js` `PostgreSQL` `Prisma` `Go` `gRPC`
+[Backend](https://github.com/hltav/mobility_project_backend) • [Frontend](https://github.com/hltav/mobility-frontend)
+
+`Go` `Laravel Go` `PostgreSQL` `PostGIS` `Angular` `TypeScript` `Valkey` `GTFS` `Docker`
 
 ---
 
