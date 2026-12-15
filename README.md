@@ -85,6 +85,8 @@ Designed as a lightweight monorepo to explore cross-stack integration and altern
   &nbsp;
   <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" title="PHP"/>
   &nbsp;
+  <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" alt="Ruby" title="Ruby"/>
+  &nbsp;
   <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js"/>
   &nbsp;
 
@@ -94,9 +96,11 @@ Designed as a lightweight monorepo to explore cross-stack integration and altern
   <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastify/fastify-original.svg" alt="Fastify" title="Fastify"/>
   &nbsp;
   <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel" title="Laravel"/>
+  &nbsp;
+  <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rails/rails-original-wordmark.svg" alt="Ruby on Rails" title="Ruby on Rails"/>
 </p>
 
-`REST APIs`  `gRPC`  `Protocol Buffers`  `Microservices`  `BullMQ`  `Hexagonal Architecture`
+`REST APIs` `gRPC` `Protocol Buffers` `Microservices` `BullMQ` `Hexagonal Architecture` `BFF` `Concurrent Processing` `Laravel Go`
 
 ---
 
